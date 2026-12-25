@@ -583,7 +583,7 @@ $("tiltBtn").addEventListener("click",function(){
    Details line and instant depth keeps working. The ~25 MB model + ORT
    WASM runtime cannot be inlined into this artifact, so if the host blocks
    the CDN itself there is no third path — the Details line will say so. */
-var AI_LIB_URL="https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1/dist/transformers.web.min.js";
+var AI_LIB_URL="https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1";
 var AI_MODEL="Xenova/depth-anything-small-hf";
 var aiWorker=null, aiJob=0, aiTimer=null, aiBusy=false;
 var aiMainLib=null, aiMainEstimator=null, aiErrors=[];
