@@ -2,13 +2,13 @@
 /* Service worker: cache the app shell so the installed PWA opens offline.
    Cross-origin requests (the optional AI depth library/model) are
    network-only; the ~25 MB model is never precached. */
-var CACHE = "3d-photo-viewer-v20261225a";
+var CACHE = "3d-photo-viewer-v20261229a";
 var SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/style.css?v=20261225a",
-  "./assets/app.js?v=20261225a",
+  "./assets/style.css?v=20261225b",
+  "./assets/app.js?v=20261225b",
   "./assets/favicon.svg",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
@@ -25,7 +25,8 @@ self.addEventListener("activate", function (event) {
   event.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (key) {
-        return key === CACHE ? null : caches.delete(key);
+        return key.indexOf("3d-photo-viewer-") === 0 && key !== CACHE
+          ? caches.delete(key) : null;
       }));
     }).then(function () { return self.clients.claim(); })
   );
