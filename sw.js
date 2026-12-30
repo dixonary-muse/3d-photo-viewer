@@ -2,13 +2,13 @@
 /* Service worker: cache the app shell so the installed PWA opens offline.
    Cross-origin requests (the optional AI depth library/model) are
    network-only; the ~25 MB model is never precached. */
-var CACHE = "3d-photo-viewer-v20261229a";
+var CACHE = "3d-photo-viewer-v20261230a";
 var SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/style.css?v=20261225b",
-  "./assets/app.js?v=20261225b",
+  "./assets/style.css?v=20261230a",
+  "./assets/app.js?v=20261230a",
   "./assets/favicon.svg",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
