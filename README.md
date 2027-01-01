@@ -14,7 +14,7 @@ Pick a photo from your device and view it Facebook-style with depth parallax —
 - **Controls** — depth strength, focal plane, edge margin, invert depth, depth-map view, hold-to-compare original, reset view, immersive fullscreen, auto-sway, phone tilt.
 - **Export** — snapshot PNG and a 4-second sway video (MP4 where supported, otherwise WebM) via the share sheet or download.
 - **PWA** — add to your home screen; the app shell then opens offline (the AI model still needs a connection the first time).
-- 中文／English toggle and 小／中／大 font size.
+- 中文／English toggle and 小／中／大 font size; both choices are remembered and shared with the other Dixonary GitHub mini apps.
 
 - **即時 3D**——揀相即刻有裝置內深度估算，唔使等、唔上載。
 - **AI 深度增強**——可選下載約 25 MB 嘅 Depth Anything 模型（經 Transformers.js），喺你部裝置估算真實單目深度，有進度同取消；背景 worker 被擋會自動用另一種方式重試，兩種都失敗就繼續用即時深度。
@@ -22,7 +22,7 @@ Pick a photo from your device and view it Facebook-style with depth parallax —
 - **控制**——3D 強度、焦平面、邊緣留白、反轉深度、深度圖、按住對比原圖、重置視角、全螢幕、自動搖擺、手機傾斜。
 - **匯出**——快照 PNG 同 4 秒搖擺影片（支援時 MP4，否則 WebM），經分享表或下載。
 - **PWA**——加到主畫面，之後離線都開到（AI 模型首次仍需網絡）。
-- 中文／English 切換同小／中／大字體。
+- 中文／English 切換同小／中／大字體；兩項選擇會記住並同其他 Dixonary GitHub 小工具共用。
 
 ## Privacy / 私隱
 
@@ -32,9 +32,9 @@ Your photo is processed entirely on your device and is never uploaded. The only 
 
 ## Limits / 限制
 
-A normal flat photo carries no real depth data a browser can read (iPhone Portrait depth included), so depth is estimated — photos with a clear subject in front of a background look best. Settings are kept for the current session only.
+A normal flat photo carries no real depth data a browser can read (iPhone Portrait depth included), so depth is estimated — photos with a clear subject in front of a background look best. Language and font-size choices are remembered and shared with the other Dixonary GitHub mini apps; other settings are kept for the current session only.
 
-普通平面相片冇瀏覽器讀到嘅真實深度資料（包括 iPhone 人像深度），所以深度係估算出嚟——主體同背景分明嘅相效果最好。設定只保留今次使用期間。
+普通平面相片冇瀏覽器讀到嘅真實深度資料（包括 iPhone 人像深度），所以深度係估算出嚟——主體同背景分明嘅相效果最好。語言同字體選擇會記住並同其他 Dixonary GitHub 小工具共用，其他設定只保留今次使用期間。
 
 ## Branches / 分支
 
