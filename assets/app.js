@@ -10,7 +10,7 @@ en:{
   helpTitle:"How it works", fontSize:"Font size", fullscreen:"Fullscreen", exitFullscreen:"Exit fullscreen",
   frameFill:"Fill", frameFit:"Fit", frameLabel:"Photo framing", details:"Details",
   badgeDemo:"Demo scene · built-in depth", badgeInstant:"Instant depth estimate", badgeAI:"AI depth · Depth Anything",
-  privacy:"<b>Your photo never leaves this device.</b> All depth estimation and rendering happen locally in your browser. The only download is the optional AI depth model (~25 MB, from Hugging Face) if you tap “Enhance with AI depth” — your photo is not sent with it. Settings last for this session only.",
+  privacy:"<b>Your photo never leaves this device.</b> All depth estimation and rendering happen locally in your browser. The only download is the optional AI depth model (~25 MB, from Hugging Face) if you tap “Enhance with AI depth” — your photo is not sent with it. Language and font-size choices are remembered and shared with the other Dixonary GitHub mini apps; other settings last for this session only.",
   stDemo:"This is a built-in demo scene with known depth. Drag or move your pointer — then choose one of your own photos.",
   stInstant:"Instant depth estimate ready — drag, move your pointer, or tilt. For a much better result, try “Enhance with AI depth”.",
   stAIReady:"AI depth applied. Drag or tilt to feel the difference.",
@@ -48,7 +48,7 @@ en:{
     "<h3>4 · Sliders &amp; toggles</h3><ul><li><b>3D strength</b> — how far layers shift. Too much stretches edges.</li><li><b>Focal plane</b> — the depth that stays still; move it toward the subject.</li><li><b>Edge margin</b> — zooms in slightly so shifting never reveals gaps.</li><li><b>Invert depth</b> — if near and far look swapped.</li><li><b>View depth map</b> — bright = near, dark = far.</li><li><b>Hold to compare</b> — press and hold to see the flat original.</li></ul>"+
     "<h3>5 · Save &amp; share</h3><p><b>Save snapshot PNG</b> captures the current 3D view. <b>Export sway video</b> records a 4-second looping sway (MP4 where the browser supports it, otherwise WebM — the format is labelled). On a phone both open the share sheet so you can save to Photos or Files.</p>"+
     "<h3>Honest limits</h3><p>A single flat photo contains no true depth data. Unlike iPhone Portrait mode — whose depth map browsers cannot read from the file — depth here is <b>estimated</b>, so results vary by photo: busy edges, glass, mirrors and very flat scenes can look warped. Large photos are downscaled for processing while keeping display quality. HEIC files may need converting to JPEG first (the iOS photo picker normally supplies JPEG automatically).</p>"+
-    "<h3>Privacy</h3><p>Your photo is processed entirely on this device and never uploaded. The only network use is the optional AI model download. No accounts, no analytics; settings last for this session only.</p>"
+    "<h3>Privacy</h3><p>Your photo is processed entirely on this device and never uploaded. The only network use is the optional AI model download. No accounts, no analytics; language and font-size choices are remembered and shared with the other Dixonary GitHub mini apps, while other settings last for this session only.</p>"
 },
 zh:{
   help:"說明", hint:"拖動、移動指標或傾斜手機來環顧", reset:"重置視角",
@@ -59,7 +59,7 @@ zh:{
   helpTitle:"使用說明", fontSize:"字體大小", fullscreen:"全螢幕", exitFullscreen:"退出全螢幕",
   frameFill:"填滿", frameFit:"完整顯示", frameLabel:"相片框法", details:"詳情",
   badgeDemo:"示範場景 · 內置深度", badgeInstant:"即時深度估算", badgeAI:"AI 深度 · Depth Anything",
-  privacy:"<b>你的相片不會離開這部裝置。</b>所有深度估算與渲染都在瀏覽器本機進行。唯一會下載的是可選的 AI 深度模型（約 25 MB，來自 Hugging Face），而且只有在你點按「以 AI 深度增強」時才下載——相片不會隨之傳送。設定只保留於本次工作階段。",
+  privacy:"<b>你的相片不會離開這部裝置。</b>所有深度估算與渲染都在瀏覽器本機進行。唯一會下載的是可選的 AI 深度模型（約 25 MB，來自 Hugging Face），而且只有在你點按「以 AI 深度增強」時才下載——相片不會隨之傳送。語言與字體選擇會記住並同其他 Dixonary GitHub 小工具共用，其他設定只保留於本次工作階段。",
   stDemo:"這是內置的示範場景，深度已知。試下拖動或移動指標，然後選擇你自己的相片。",
   stInstant:"即時深度估算完成——拖動、移動指標或傾斜手機即可。想效果更好，可試「以 AI 深度增強」。",
   stAIReady:"已套用 AI 深度。拖動或傾斜手機感受分別。",
@@ -97,9 +97,18 @@ zh:{
     "<h3>4 · 滑桿與開關</h3><ul><li><b>3D 強度</b>——圖層錯動幅度，太高會拉扯邊緣。</li><li><b>焦平面</b>——保持靜止的深度，移向主體效果較好。</li><li><b>邊緣留白</b>——稍微放大，避免錯動時露出空隙。</li><li><b>反轉深度</b>——遠近看起來倒轉時使用。</li><li><b>查看深度圖</b>——亮＝近，暗＝遠。</li><li><b>按住比較原圖</b>——按住查看平面原圖。</li></ul>"+
     "<h3>5 · 儲存與分享</h3><p><b>儲存快照 PNG</b>擷取目前 3D 視角。<b>匯出搖擺影片</b>錄製 4 秒循環搖擺（瀏覽器支援時用 MP4，否則 WebM，會標明格式）。手機上兩者都會開啟分享表，可儲存到相片或檔案。</p>"+
     "<h3>誠實的限制</h3><p>一張平面相片本身沒有真實深度數據。與 iPhone 人像模式不同（其深度圖瀏覽器無法從檔案讀取），這裡的深度是<b>估算</b>出來的，效果視乎相片：邊緣複雜、玻璃、鏡面、非常平坦的場景可能看起來扭曲。大相片會縮小處理以保持顯示質素。HEIC 檔案可能需先轉為 JPEG（iOS 相片選擇器通常會自動提供 JPEG）。</p>"+
-    "<h3>私隱</h3><p>你的相片全程在這部裝置處理，永不上傳。唯一網絡使用是可選的 AI 模型下載。無帳戶、無分析；設定只保留於本次工作階段。</p>"
+    "<h3>私隱</h3><p>你的相片全程在這部裝置處理，永不上傳。唯一網絡使用是可選的 AI 模型下載。無帳戶、無分析；語言與字體選擇會記住並同其他 Dixonary GitHub 小工具共用，其他設定只保留於本次工作階段。</p>"
 }};
 var lang = "en";
+var fontSize = "m";
+try {
+  var _sharedLang = localStorage.getItem("dixonary-lang");
+  if (_sharedLang === "zh" || _sharedLang === "en") lang = _sharedLang;
+  localStorage.setItem("dixonary-lang", lang);
+  var _sharedFs = localStorage.getItem("dixonary-font-size");
+  if (_sharedFs === "s" || _sharedFs === "m" || _sharedFs === "l") fontSize = _sharedFs;
+  localStorage.setItem("dixonary-font-size", fontSize);
+} catch(e){}
 function t(k){ return I18N[lang][k] || I18N.en[k] || k; }
 function fmt(s, o){ return s.replace(/\{(\w+)\}/g, function(m,k){ return (o&&o[k]!=null)?o[k]:m; }); }
 
@@ -931,18 +940,23 @@ function applyLang(){
   if(lastStatus) setStatus(lastStatus.key,lastStatus.params,lastStatus.cls,lastStatus.detail);
   updateVideoFmt();
 }
-$("langEn").addEventListener("click",function(){ lang="en"; applyLang(); });
-$("langZh").addEventListener("click",function(){ lang="zh"; applyLang(); });
+$("langEn").addEventListener("click",function(){ lang="en"; try{localStorage.setItem("dixonary-lang",lang);}catch(e){} applyLang(); });
+$("langZh").addEventListener("click",function(){ lang="zh"; try{localStorage.setItem("dixonary-lang",lang);}catch(e){} applyLang(); });
+function applyFontSize(){
+  document.querySelectorAll("#fontSeg button").forEach(function(x){
+    x.setAttribute("aria-pressed",x.getAttribute("data-font")===fontSize?"true":"false");
+  });
+  document.documentElement.style.fontSize={s:"15px",m:"17px",l:"19.5px"}[fontSize];
+}
 document.querySelectorAll("#fontSeg button").forEach(function(b){
   b.addEventListener("click",function(){
-    document.querySelectorAll("#fontSeg button").forEach(function(x){
-      x.setAttribute("aria-pressed",x===b?"true":"false");
-    });
-    var size={s:"15px",m:"17px",l:"19.5px"}[b.getAttribute("data-font")];
-    document.documentElement.style.fontSize=size;
+    fontSize=b.getAttribute("data-font");
+    try{localStorage.setItem("dixonary-font-size",fontSize);}catch(e){}
+    applyFontSize();
     setTimeout(fitCanvas,30);
   });
 });
+applyFontSize();
 function updateVideoFmt(){
   var pick=pickVideoMime();
   $("videoFmt").textContent = pick ? "· "+pick.label : "";
